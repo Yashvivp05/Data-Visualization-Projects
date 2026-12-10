@@ -79,7 +79,7 @@ The dashboard provides insights into customer retention, churn rate, monthly rev
 
 | File | Description |
 |---|---|
-| `Customer_Churn_Analysis.pbix` | Power BI dashboard source file |
+| `Customer Churn Analysis.pbix` | Power BI dashboard source file |
 | `Customer_Churn_Analysis.sql` | SQL queries for data analysis |
 | `WA_Fn-UseC_-Telco-Customer-Churn.csv` | Original customer churn dataset |
 | `Customer_Churn_Dashboard.png` | Dashboard screenshot |
